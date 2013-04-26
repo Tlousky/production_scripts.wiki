@@ -34,3 +34,5 @@ To use the addon:
 5. Click on the "Create File Nodes" button.
 6. Render your scene.
 7. Open your output folder and enjoy!
+
+![Instructions](http://bioblog3d.files.wordpress.com/2013/04/addon_instructions.jpg)
