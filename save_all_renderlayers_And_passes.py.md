@@ -2,6 +2,8 @@
 ### Author: Tamir Lousky
 ### Version: 0.01
 
+<iframe width="560" height="315" src="http://www.youtube.com/embed/6lzzfEdxQik" frameborder="0" allowfullscreen></iframe>
+
 ## Purpose
 The purpose of this script is to make it easy for anyone to render out all the
 render passes on all render layers into files, to composite in any program they
