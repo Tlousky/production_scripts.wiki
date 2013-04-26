@@ -9,7 +9,7 @@ would like to use (e.g. GIMP / Photoshop / Nuke / AE).
 
 One of the concept / texture artists I work with asked for a quick way to do this,
 as he repeatedly had to save to individual images manually through the image editor,
-or to anually create and connect the renderlayer node's pass outputs into file output
+or to manually create and connect the renderlayer node's pass outputs into file output
 node/s, a repetitive time consuming task.
 
 ## Description
