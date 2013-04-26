@@ -2,7 +2,7 @@
 ### Author: Tamir Lousky
 ### Version: 0.01
 
-<iframe width="560" height="315" src="http://www.youtube.com/embed/6lzzfEdxQik" frameborder="0" allowfullscreen></iframe>
+[Video Instructions on using this addon](http://www.youtube.com/embed/6lzzfEdxQik)
 
 ## Purpose
 The purpose of this script is to make it easy for anyone to render out all the
