@@ -1,8 +1,14 @@
 # Save all Renderlayers and Passes
 ### Author: Tamir Lousky
-### Version: 0.01
+### Version: 0.02
 
 [Video Instructions on using this addon](http://www.youtube.com/embed/6lzzfEdxQik)
+
+## Version 0.02 updates
+1. updated script to accommodate API changes in Blender 2.67, but still support
+   older versions.
+2. Fixed bug with creating file outputs for environment render passes 
+   (Thanks for reporting it Harry Haran!).
 
 ## Purpose
 The purpose of this script is to make it easy for anyone to render out all the
