@@ -1,5 +1,7 @@
 # Batch Converter
 
+https://youtu.be/ZV87Y1Jb6dY
+
 ## Description:
 This script converts all the images specified in the source folder, and creates converted copies with the same name in another folder (or the same one if source and destination are the same).
 
